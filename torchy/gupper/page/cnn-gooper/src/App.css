@@ -1,0 +1,144 @@
+
+body {
+min-height: 100vh;
+border: 10px solid rgb(48, 15, 54);
+border-radius: 5px;
+
+background: linear-gradient(0deg, rgba(163, 117, 209, 0.7) 0%, rgba(107, 87, 181, 0.3) 61%);
+background-repeat: no-repeat;
+background-size: cover;
+font-family:system-ui;
+line-height: 2;
+color: #8e4ea3;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+h2 {
+
+    font-size:  30px;
+}
+
+h3 {
+    color: #381f40;
+    font-size: 15px;
+    text-align: center;
+}
+.TheTitle {
+    display: flex;
+    justify-content: center;
+}
+.imggupper{
+    display:block;
+    margin-left:  auto;
+    margin-right: auto;
+    
+}
+
+.uploadWrap {
+    display: flex;
+     justify-content: center;
+    align-items: center;
+}
+.confidence{
+display: flex;
+     justify-content: center;
+    align-items: center;
+
+}
+.uploadBox {
+    display: flex;
+    margin-bottom: 40px;
+    width: 500px;
+    height: 350px;
+    border: 4px solid rgb(161, 120, 161);
+    border-radius: 4px;
+    box-shadow: 0 0 1px 1px rgb(186, 162, 186)
+    
+
+}
+.uploadBox:hover{
+    background-color: rgb(152, 120, 151);
+}
+.details {
+    display: flex;
+    justify-content: center;
+  
+    color:#8c82adfd;
+}
+.detail_text {
+
+    min-width: 0;
+    width: 1000px;
+}
+
+.link{
+text-decoration : none;
+
+}
+.nav{
+
+   
+   
+    background:rgba(255, 255, 255, 0.365);
+    border-bottom: 2px solid rgb(28, 24, 41);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+     display:flex;
+    align-items:start;
+    justify-content: flex-start;
+}
+.nav ul {
+list-style: none;
+display: flex;
+
+}
+.nav ul li {
+    margin-right: 80px;
+    color:#211326;
+    font-size: 40px;
+}
+
+.navButton{
+    background: none;
+    border:none;
+    padding:0;
+    font:inherit;
+    color:inherit;
+    cursor:pointer;
+}
+.navButton:hover {
+
+    text-decoration:underline;
+}
+.entry{
+
+    display:flex;
+    margin-left:50px;
+}
+.entryIMGCont {
+width: 150px;
+height: 150px;
+overflow:hidden;
+flex-shrink: 0;
+}
+
+
+.entryIMG {
+height: 100%;
+width: 100%;
+
+}
+.entryText{
+    margin-left:10px;
+    display: flex;
+    flex-direction: column;
+   gap:1px;
+}
+.entryText ul {
+    margin:-2px;
+}
+.entryTitle{
+    font-size: 20px;
+}
